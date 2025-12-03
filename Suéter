@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Suéter Digital</title>
+<style>
+    body {
+        background: #2b221d;
+        font-family: Arial, sans-serif;
+        color: #f5e8d8;
+        text-align: center;
+        padding: 20px;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    .sweater {
+        width: 240px;
+        height: 270px;
+        background: #4b3a30;
+        border-radius: 20px;
+        margin: 20px auto;
+        position: relative;
+        box-shadow: 0 0 18px rgba(0,0,0,0.5);
+    }
+
+    .button {
+        background: #6a5144;
+        padding: 12px;
+        border-radius: 10px;
+        margin: 12px auto;
+        width: 75%;
+        cursor: pointer;
+        transition: 0.2s;
+        font-size: 17px;
+    }
+
+    .button:hover {
+        background: #806254;
+    }
+
+    #message, #gift {
+        display: none;
+        margin-top: 20px;
+        background: #3c2f29;
+        padding: 15px;
+        border-radius: 8px;
+        animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+</style>
+
+<script>
+    function showMessage(){
+        document.getElementById("message").style.display = "block";
+    }
+    function showGift(){
+        document.getElementById("gift").style.display = "block";
+    }
+</script>
+</head>
+<body>
+
+<h1>Tu Suéter Digital 🧣✨</h1>
+
+<div class="sweater"></div>
+
+<div class="button" onclick="showMessage()">Abrir suéter</div>
+<div class="button" onclick="window.location.href='https://open.spotify.com/playlist/37i9dQZF1DX3PIPIT6lEg5'">Playlist</div>
+<div class="button" onclick="showGift()">Regalo oculto</div>
+
+<div id="message">
+    <p>Si estuvieras aquí, este sería el suéter que te pondría…  
+    para que te sintieras cerquita de mí, aunque estemos lejos.</p>
+</div>
+
+<div id="gift">
+    <p>💛 Aquí estará tu sorpresa especial.  
+    (Foto, texto o lo que tú quieras poner luego.)</p>
+</div>
+
+</body>
+</html>
